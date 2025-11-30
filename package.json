@@ -1,0 +1,34 @@
+{
+    "name": "sina2",
+    "version": "0.1.0-beta.1",
+    "description": "A professional Select2 wrapper (Beta release)",
+    "main": "dist/sina2.js",
+    "files": [
+        "dist"
+    ],
+    "peerDependencies": {
+        "select2": ">=4.0.0"
+    },
+    "scripts": {
+        "build": "cpx src/sina2.js dist/ && terser src/sina2.js --compress --mangle --output dist/sina2.min.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/sina-miri/sina2.git"
+    },
+    "keywords": [
+        "select2",
+        "jquery",
+        "dropdown",
+        "wrapper"
+    ],
+    "author": "Sina Miri",
+    "license": "MIT",
+    "publishConfig": {
+        "access": "public"
+    },
+    "devDependencies": {
+        "cpx": "^1.5.0",
+        "terser": "^5.44.1"
+    }
+}
